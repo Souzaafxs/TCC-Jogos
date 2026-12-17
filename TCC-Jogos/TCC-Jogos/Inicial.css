@@ -1,0 +1,480 @@
+
+.hero {
+    min-height: 440px;
+
+    display: flex;
+    align-items: center;
+
+    position: relative;
+    overflow: hidden;
+
+    background:
+        radial-gradient(ellipse at 75% 40%, rgba(0, 130, 255, 0.20), transparent 45%),
+        linear-gradient(120deg, #0b1525, #080d16);
+}
+
+.hero-background {
+    position: absolute;
+    width: 400px;
+    height: 400px;
+
+    right: 8%;
+    top: 20px;
+
+    border: 1px solid rgba(0, 212, 255, 0.10);
+    border-radius: 50%;
+
+    box-shadow:
+        0 0 0 40px rgba(0, 212, 255, 0.02),
+        0 0 0 80px rgba(0, 212, 255, 0.02);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
+
+.hero h1 {
+    max-width: 700px;
+    margin: 18px 0;
+
+    font-size: clamp(34px, 5vw, 56px);
+    line-height: 1.15;
+}
+
+.hero h1 span {
+    color: var(--secondary);
+}
+
+.hero p {
+    max-width: 570px;
+    margin-bottom: 28px;
+
+    color: var(--text-muted);
+    font-size: 15px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+
+/*PESQUISA*/
+
+.search-section {
+    padding: 35px 0 20px;
+}
+
+.search-box {
+    max-width: 750px;
+    margin: 0 auto;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 8px 10px 8px 18px;
+
+    background-color: var(--card-background);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+.search-icon {
+    color: var(--secondary);
+    font-size: 26px;
+}
+
+.search-box input {
+    flex: 1;
+    min-width: 0;
+
+    background: transparent;
+    border: none;
+    outline: none;
+
+    color: white;
+    font-size: 14px;
+}
+
+.search-box input::placeholder {
+    color: #718096;
+}
+
+.search-box button {
+    padding: 10px 20px;
+
+    background-color: var(--primary);
+    color: white;
+
+    border: none;
+    border-radius: 7px;
+
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.search-box button:hover {
+    background-color: #0870d1;
+}
+
+.search-description {
+    margin-top: 12px;
+    text-align: center;
+
+    color: var(--text-muted);
+    font-size: 12px;
+}
+
+
+/*SEÇÃO DE JOGOS*/
+
+.games-section {
+    padding: 75px 0;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+
+    margin-bottom: 30px;
+}
+
+.section-heading h2,
+.about-section h2 {
+    margin-top: 8px;
+    font-size: 30px;
+}
+
+.section-heading p,
+.about-section p {
+    color: var(--text-muted);
+    font-size: 14px;
+}
+
+.games-count {
+    color: var(--secondary);
+    font-size: 13px;
+}
+
+
+/*CARDS DOS JOGOS*/
+
+.games-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.game-card {
+    overflow: hidden;
+
+    background-color: var(--card-background);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+
+    transition: 0.25s;
+}
+
+.game-card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(0, 212, 255, 0.55);
+
+    box-shadow: 0 8px 25px rgba(0, 140, 255, 0.12);
+}
+
+
+/* ÁREA VISUAL DOS CARDS */
+
+.game-art {
+    width: 100%;
+    height: 190px;
+    overflow: hidden;
+    background-color: #101a29;
+}
+
+.game-art img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.35s ease;
+}
+
+/* EFEITO AO PASSAR O MOUSE */
+
+.game-card:hover .game-art img {
+    transform: scale(1.06);
+}
+
+/*CORES INDIVIDUAIS DOS JOGOS*/
+
+.king-legacy {
+    background: linear-gradient(135deg, #153e5c, #087b99);
+}
+
+.blox-fruits {
+    background: linear-gradient(135deg, #652b36, #c45a38);
+}
+
+.jujutsu-infinite {
+    background: linear-gradient(135deg, #29234d, #6145a1);
+}
+
+.shinobi-life {
+    background: linear-gradient(135deg, #19432e, #348c64);
+}
+
+.ark-pc {
+    background: linear-gradient(135deg, #53402b, #a77c43);
+}
+
+.ark-mobile {
+    background: linear-gradient(135deg, #354b55, #648a9a);
+}
+
+
+/*INFORMAÇÕES DOS CARDS*/
+
+.game-info {
+    padding: 17px;
+}
+
+.game-info h3 {
+    font-size: 16px;
+    margin-bottom: 7px;
+}
+
+.game-info span {
+    color: var(--text-muted);
+    font-size: 12px;
+}
+
+.game-info b {
+    color: var(--secondary);
+    margin-left: 4px;
+}
+
+.no-results {
+    display: none;
+
+    padding: 30px;
+    text-align: center;
+
+    color: var(--text-muted);
+}
+
+
+/*TRADE CENTER*/
+
+.trade-section {
+    padding: 65px 0;
+}
+
+.trade-content {
+    min-height: 300px;
+    padding: 45px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 35px;
+
+    background:
+        radial-gradient(circle at 80% 50%, rgba(0, 212, 255, 0.12), transparent 35%),
+        linear-gradient(135deg, #101f33, #0d1725);
+
+    border: 1px solid rgba(0, 212, 255, 0.18);
+    border-radius: 16px;
+}
+
+.trade-text {
+    max-width: 550px;
+}
+
+.trade-text h2 {
+    margin: 12px 0;
+    font-size: 32px;
+}
+
+.trade-text h2 span {
+    color: var(--secondary);
+}
+
+.trade-text p {
+    margin-bottom: 24px;
+
+    color: var(--text-muted);
+    font-size: 14px;
+}
+
+.trade-decoration {
+    width: 220px;
+    height: 220px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    background: rgba(0, 212, 255, 0.04);
+    border: 1px solid rgba(0, 212, 255, 0.20);
+    border-radius: 50%;
+}
+
+.trade-symbol {
+    color: var(--secondary);
+    font-size: 65px;
+}
+
+.trade-decoration span {
+    color: var(--text-muted);
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+
+/*SOBRE*/
+
+.about-section {
+    padding: 65px 0 85px;
+}
+
+.about-section p {
+    max-width: 650px;
+    margin-top: 15px;
+    line-height: 1.8;
+}
+
+
+/*Responsividade*/
+
+@media (max-width: 900px) {
+
+    .games-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .trade-decoration {
+        width: 180px;
+        height: 180px;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .hero {
+        min-height: 400px;
+    }
+
+    .hero-content {
+        padding-top: 60px;
+        padding-bottom: 60px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .section-heading h2,
+    .about-section h2 {
+        font-size: 25px;
+    }
+
+    .games-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .game-art {
+        height: 190px;
+    }
+
+    .trade-content {
+        padding: 30px 22px;
+
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .trade-decoration {
+        align-self: center;
+    }
+
+    .search-box {
+        gap: 8px;
+        padding-left: 12px;
+    }
+
+    .search-box button {
+        padding: 10px 12px;
+    }
+
+    .search-box input {
+        font-size: 12px;
+    }
+
+}
+
+/* AJUSTES FINAIS PARA TELAS MENORES */
+#jogos, #trade, #sobre {
+    scroll-margin-top: 90px;
+}
+
+@media (max-width: 900px) {
+    .games-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .games-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .game-art {
+        height: 200px;
+    }
+
+    .trade-content {
+        padding: 30px 22px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .trade-decoration {
+        align-self: center;
+    }
+
+    .section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 12px;
+    }
+}

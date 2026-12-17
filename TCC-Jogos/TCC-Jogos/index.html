@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Nexus Infos - Consulte informações, itens e novidades dos seus jogos favoritos."
+    />
+
+    <title>Nexus Infos | Central de Informações</title>
+
+    <link rel="stylesheet" href="./NexusGeral.css" />
+    <link rel="stylesheet" href="./Inicial.css" />
+
+    <script src="./NexusGeral.js" defer></script>
+    <script src="./Inicial.js" defer></script>
+  </head>
+
+  <body>
+    <!-- CABEÇALHO -->
+    <header class="header">
+      <div class="container header-content">
+        <a href="index.html" class="logo">
+          <span class="logo-icon">N</span>
+          <span>NEXUS<span class="logo-highlight">INFOS</span></span>
+        </a>
+
+        <button class="menu-button" id="menuButton" aria-label="Abrir menu">
+          ☰
+        </button>
+
+        <nav class="navigation" id="navigation">
+          <a href="index.html" class="active">Início</a>
+          <a href="#jogos">Jogos</a>
+          <a href="#trade">Trade Center</a>
+          <a href="#sobre">Sobre</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- APRESENTAÇÃO -->
+      <section class="hero">
+        <div class="hero-background"></div>
+
+        <div class="container hero-content">
+          <span class="section-label"> SUA CENTRAL DE INFORMAÇÕES </span>
+
+          <h1>
+            Explore seus jogos.<br />
+            Descubra tudo no <span>Nexus Infos.</span>
+          </h1>
+
+          <p>
+            Encontre informações, consulte itens e descubra conteúdos dos seus
+            jogos favoritos em um só lugar.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#jogos" class="button button-primary"> Explorar jogos </a>
+
+            <a href="#trade" class="button button-secondary">
+              Acessar Trade Center
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- PESQUISA -->
+      <section class="search-section">
+        <div class="container">
+          <div class="search-box">
+            <span class="search-icon">⌕</span>
+
+            <input
+              type="text"
+              id="gameSearch"
+              placeholder="Pesquisar um jogo..."
+              autocomplete="off"
+            />
+
+            <button id="searchButton">Buscar</button>
+          </div>
+
+          <p class="search-description">
+            Pesquise e encontre rapidamente o jogo que procura.
+          </p>
+        </div>
+      </section>
+
+      <!-- JOGOS -->
+      <section class="games-section" id="jogos">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <span class="section-label">EXPLORE O UNIVERSO</span>
+              <h2>Jogos disponíveis</h2>
+              <p>Escolha um jogo para consultar seus itens e informações.</p>
+            </div>
+
+            <span class="games-count" id="gamesCount"> 6 jogos </span>
+          </div>
+
+          <div class="games-grid" id="gamesGrid">
+            <!-- KING LEGACY -->
+            <a
+              href="pages/jogos/king-legacy.html"
+              class="game-card"
+              data-game="king legacy"
+            >
+              <div class="game-art">
+                <img
+                  src="assets/king-legacy.webp"
+                  alt="King Legacy"
+                  loading="lazy"
+                />
+              </div>
+
+              <div class="game-info">
+                <h3>King Legacy</h3>
+                <span>Explorar informações <b>→</b></span>
+              </div>
+            </a>
+
+            <!-- BLOX FRUITS -->
+            <a
+              href="pages/jogos/blox-fruits.html"
+              class="game-card"
+              data-game="blox fruits"
+            >
+              <div class="game-art">
+                <img
+                  src="assets/blox-fruits.webp"
+                  alt="Blox Fruits"
+                  loading="lazy"
+                />
+              </div>
+
+              <div class="game-info">
+                <h3>Blox Fruits</h3>
+                <span>Explorar informações <b>→</b></span>
+              </div>
+            </a>
+
+            <!-- JUJUTSU INFINITE -->
+            <a
+              href="pages/jogos/jujutsu-infinite.html"
+              class="game-card"
+              data-game="jujutsu infinite"
+            >
+              <div class="game-art">
+                <img
+                  src="assets/jujutsu-infinite.webp"
+                  alt="Jujutsu Infinite"
+                  loading="lazy"
+                />
+              </div>
+
+              <div class="game-info">
+                <h3>Jujutsu Infinite</h3>
+                <span>Explorar informações <b>→</b></span>
+              </div>
+            </a>
+
+            <!-- SHINOBI LIFE -->
+            <a
+              href="pages/jogos/shinobi-life.html"
+              class="game-card"
+              data-game="shinobi life shindo life"
+            >
+              <div class="game-art">
+                <img
+                  src="assets/shinobi-life.webp"
+                  alt="Shinobi Life"
+                  loading="lazy"
+                />
+              </div>
+
+              <div class="game-info">
+                <h3>Shinobi Life</h3>
+                <span>Explorar informações <b>→</b></span>
+              </div>
+            </a>
+
+            <!-- ARK PC -->
+            <a
+              href="pages/jogos/ark-pc.html"
+              class="game-card"
+              data-game="ark ark survival evolved pc computador"
+            >
+              <div class="game-art">
+                <img
+                  src="assets/ark-pc.webp"
+                  alt="ARK para PC"
+                  loading="lazy"
+                />
+              </div>
+
+              <div class="game-info">
+                <h3>ARK para PC</h3>
+                <span>Explorar informações <b>→</b></span>
+              </div>
+            </a>
+
+            <!-- ARK MOBILE -->
+            <a
+              href="pages/jogos/ark-mobile.html"
+              class="game-card"
+              data-game="ark mobile celular"
+            >
+              <div class="game-art">
+                <img
+                  src="assets/ark-mobile.webp"
+                  alt="ARK Mobile"
+                  loading="lazy"
+                />
+              </div>
+
+              <div class="game-info">
+                <h3>ARK Mobile</h3>
+                <span>Explorar informações <b>→</b></span>
+              </div>
+            </a>
+          </div>
+
+          <p class="no-results" id="noResults">Nenhum jogo encontrado.</p>
+        </div>
+      </section>
+
+      <!-- TRADE CENTER -->
+      <section class="trade-section" id="trade">
+        <div class="container">
+          <div class="trade-content">
+            <div class="trade-text">
+              <span class="section-label">
+                CONECTE-SE COM OUTROS JOGADORES
+              </span>
+
+              <h2>Bem-vindo ao <span>Trade Center.</span></h2>
+
+              <p>
+                Encontre jogadores, publique suas ofertas e descubra
+                oportunidades de negociação em diferentes jogos.
+              </p>
+
+              <a href="pages/trade/index.html" class="button button-primary">
+                Conhecer Trade Center →
+              </a>
+            </div>
+
+            <div class="trade-decoration">
+              <div class="trade-symbol">⇄</div>
+
+              <span>OFERTAS</span>
+              <span>JOGADORES</span>
+              <span>NEGOCIAÇÕES</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SOBRE -->
+      <section class="about-section" id="sobre">
+        <div class="container">
+          <span class="section-label">SOBRE O PROJETO</span>
+
+          <h2>Um universo de informações.</h2>
+
+          <p>
+            O Nexus Infos é um projeto criado para reunir informações de
+            diferentes jogos em um único lugar. Nosso objetivo é facilitar
+            pesquisas, consultas de itens e a interação entre jogadores.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="footer">
+      <div class="container footer-content">
+        <a href="index.html" class="logo">
+          <span class="logo-icon">N</span>
+          <span>NEXUS<span class="logo-highlight">INFOS</span></span>
+        </a>
+
+        <p>Sua central de informações sobre jogos.</p>
+
+        <span class="footer-copy">
+          © 2026 Nexus Infos. Projeto independente.
+        </span>
+      </div>
+    </footer>
+  </body>
+</html>
